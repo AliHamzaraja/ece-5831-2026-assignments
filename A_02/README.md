@@ -9,7 +9,7 @@
 
 ## Running in VS Code
 1. Install the Python and Jupyter extensions.
-2. Open `numpy-tutorials.ipynb` and select your local Python environment.
+2. Open `numpy-tutorials.ipynb` and select your anaconda Python environment.
 3. Install NumPy in that environment if needed (`%pip install numpy` in a notebook cell).
 4. Restart the kernel, run all cells, review the results, and save the notebook.
 
