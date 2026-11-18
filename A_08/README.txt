@@ -53,7 +53,6 @@ Test loss: 0.4564.
 
 The executed notebook includes training/validation plots, test evaluation, a classification report, a confusion matrix, and 12 prediction examples.
 
-The saved model was reloaded and verified successfully.
 
 
 
