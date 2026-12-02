@@ -1,0 +1,17 @@
+# Dataset
+data_from_kaggle/
+*.zip
+.hw9_extracted_images/
+
+# Trained models
+*.keras
+*.h5
+*.pkl
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# macOS
+.DS_Store
